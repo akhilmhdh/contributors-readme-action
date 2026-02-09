@@ -104,7 +104,7 @@ To add it to your existing workflow, **append** this to your current `.yml` work
 ## Contributors
 
 <!-- readme: <username1>,collaborators,<username2>,contributors,<username3>/- -start -->
-<!-- readme: <username1>,collaborators,<username3>,contributors,<username3>/- -end -->
+<!-- readme: <username1>,collaborators,<username2>,contributors,<username3>/- -end -->
 ```
 
 > The order of the list will be given priority. So username1 will appear first collaborators then username2 likewise.(No brackets for usernames)
